@@ -1,0 +1,9 @@
+﻿# PHP project
+*.log
+.env
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
