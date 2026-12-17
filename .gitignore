@@ -1,0 +1,18 @@
+﻿# Java
+*.class
+*.log
+*.ctxt
+.mtj.tmp/
+hs_err_pid*
+
+# Build / IDE
+.vscode/
+.idea/
+*.iml
+out/
+bin/
+target/
+
+# OS
+.DS_Store
+Thumbs.db
